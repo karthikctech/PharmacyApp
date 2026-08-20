@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.app-header {
+  background: #1e5f74;
+  color: #fff;
+  padding: 20px 30px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.app-header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.toolbar input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.toolbar button,
+.modal-actions button {
+  padding: 10px 16px;
+  background: #1e5f74;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toolbar button:hover,
+.modal-actions button:hover {
+  background: #164856;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+  margin-bottom: 14px;
+  color: #555;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.swatch.red {
+  background: #f8b4b4;
+}
+
+.swatch.yellow {
+  background: #f9e79f;
+}
+
+.swatch.amber {
+  background: #f5c563;
+}
+
+.medicine-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.medicine-table th,
+.medicine-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.medicine-table th {
+  background: #eef2f3;
+  font-weight: 600;
+}
+
+.row-expiring {
+  background-color: #f8b4b4 !important;
+}
+
+.row-low-stock {
+  background-color: #f9e79f !important;
+}
+
+.row-expiring.row-low-stock {
+  background-color: #f5c563 !important;
+}
+
+.medicine-table tbody tr:hover {
+  filter: brightness(0.97);
+}
+
+.sell-btn {
+  padding: 6px 10px;
+  background: #1e5f74;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 6px;
+  width: 380px;
+  max-width: 90%;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.modal-content form label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #444;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modal-actions button[type="button"] {
+  background: #999;
+}
+
+.modal-actions button[type="button"]:hover {
+  background: #777;
+}
+
+.sell-medicine-name {
+  font-weight: 600;
+  margin-top: -6px;
+}

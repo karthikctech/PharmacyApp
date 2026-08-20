@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC Pharmacy - Medicine Tracker</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>ABC Pharmacy</h1>
+    <p>Medicine Inventory &amp; Sales</p>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <input type="text" id="searchBox" placeholder="Search by name or brand..." />
+      <button id="addMedicineBtn">+ Add Medicine</button>
+    </section>
+
+    <section class="legend">
+      <span class="legend-item"><span class="swatch red"></span> Expiring within 30 days</span>
+      <span class="legend-item"><span class="swatch yellow"></span> Low stock (&lt; 10)</span>
+      <span class="legend-item"><span class="swatch amber"></span> Expiring &amp; low stock</span>
+    </section>
+
+    <section>
+      <table class="medicine-table">
+        <thead>
+          <tr>
+            <th>Full Name</th>
+            <th>Expiry Date</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Brand</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="medicineTableBody">
+        </tbody>
+      </table>
+      <p id="emptyState" class="empty-state" hidden>No medicines found.</p>
+    </section>
+  </main>
+
+  <div id="addMedicineModal" class="modal" hidden>
+    <div class="modal-content">
+      <h2>Add Medicine</h2>
+      <form id="addMedicineForm">
+        <label>
+          Full Name
+          <input type="text" name="fullName" required />
+        </label>
+        <label>
+          Notes
+          <textarea name="notes" rows="2"></textarea>
+        </label>
+        <label>
+          Expiry Date
+          <input type="date" name="expiryDate" required />
+        </label>
+        <label>
+          Quantity
+          <input type="number" name="quantity" min="0" required />
+        </label>
+        <label>
+          Price
+          <input type="number" name="price" min="0" step="0.01" required />
+        </label>
+        <label>
+          Brand
+          <input type="text" name="brand" required />
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="cancelAddBtn">Cancel</button>
+          <button type="submit">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="sellModal" class="modal" hidden>
+    <div class="modal-content">
+      <h2>Record Sale</h2>
+      <form id="sellForm">
+        <input type="hidden" name="medicineId" />
+        <p id="sellMedicineName" class="sell-medicine-name"></p>
+        <label>
+          Quantity to Sell
+          <input type="number" name="quantitySold" min="1" required />
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="cancelSellBtn">Cancel</button>
+          <button type="submit">Confirm Sale</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

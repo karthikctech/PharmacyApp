@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol 650mg",
+    "Notes": "For fever and mild to moderate pain relief",
+    "ExpiryDate": "2027-01-15T00:00:00",
+    "Quantity": 150,
+    "Price": 28.00,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 2,
+    "FullName": "Metronidazole 400mg",
+    "Notes": "Antibiotic for bacterial infections",
+    "ExpiryDate": "2027-02-01T00:00:00",
+    "Quantity": 6,
+    "Price": 45.00,
+    "Brand": "Sun Pharma"
+  },
+  {
+    "Id": 3,
+    "FullName": "Cetirizine 10mg",
+    "Notes": "Antihistamine for allergies",
+    "ExpiryDate": "2026-09-10T00:00:00",
+    "Quantity": 60,
+    "Price": 15.75,
+    "Brand": "Dr. Reddy\u0027s"
+  },
+  {
+    "Id": 4,
+    "FullName": "Amoxicillin 250mg",
+    "Notes": "Antibiotic, take after food",
+    "ExpiryDate": "2026-09-05T00:00:00",
+    "Quantity": 4,
+    "Price": 85.00,
+    "Brand": "Sun Pharma"
+  },
+  {
+    "Id": 5,
+    "FullName": "Benadryl Cough Syrup",
+    "Notes": "For dry cough, 100ml bottle",
+    "ExpiryDate": "2027-03-01T00:00:00",
+    "Quantity": 0,
+    "Price": 110.00,
+    "Brand": "Johnson \u0026 Johnson"
+  }
+]
